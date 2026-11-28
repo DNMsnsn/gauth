@@ -27,13 +27,13 @@ gauth/
 └── examples/server/       # complete API (register, login, refresh, logout)
 ```
 
-> The module name is `gauth` (see `go.mod`). If you publish the library, replace it with your path
-> (e.g., `github.com/DNMsnsn/gauth`) in `go.mod` and in imports.
+> The module name is `gauth` (see `go.mod`). `github.com/DNMsnsn/gauth`.
 
 ## Installation
 
 ```bash
-go get [github.com/golang-jwt/jwt/v5](https://github.com/golang-jwt/jwt/v5) golang.org/x/crypto
+go get [github.com/DNMsnsn/gauth/auth]
+go get [github.com/DNMsnsn/gauth/password]
 go mod tidy
 ```
 
