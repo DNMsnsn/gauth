@@ -1,4 +1,4 @@
-module go-jwt-auth-sys
+module github.com/DNMsnsn/gauth
 
 go 1.27.0
 
